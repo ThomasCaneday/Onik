@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+.env.*
+
+# FastAPI/Backend
+backend/app/__pycache__/
+backend/.mypy_cache/
+backend/.pytest_cache/
+backend/.env
+backend/.venv/
+
+# Node/React Native
+node_modules/
+mobile/node_modules/
+mobile/.expo/
+mobile/.expo-shared/
+mobile/dist/
+mobile/.env
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# Misc
+*.sqlite3
+*.db
+.idea/
+
+# Expo
+mobile/.expo/
+mobile/.expo-shared/
+
+# Build
+build/
+dist/
+
+# Coverage
+htmlcov/
+.coverage
+coverage.xml
+
+# Others
+*.bak
+*.swp

@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "OnikCRM",
+    "slug": "onikcrm",
+    "version": "1.0.0",
+    "extra": {
+      "eas": {"projectId": "your-id"},
+      "apiUrl": "https://your-api.railway.app"
+    },
+    "plugins": []
+  }
+}
